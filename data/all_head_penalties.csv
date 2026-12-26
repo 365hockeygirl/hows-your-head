@@ -1,0 +1,25 @@
+game_id,date_played,player_penalized_info.first_name,player_penalized_info.last_name,penalty_class,lang_penalty_description,id,player_id
+107,2024-12-01,Emmy,Fecteau,Minor,Check to the Head (Accidental),652,204
+109,2024-12-04,Maggie,Flaherty,Minor,Check to the Head (Accidental),664,79
+116,2024-12-21,Rylind,MacKinnon,Major,Major - Check to the Head,712,232
+121,2024-12-30,Catherine,Dubois,Major,Major - Check to the Head,743,157
+148,2025-02-17,Sophie,Shirley,Major,Major - Check to the Head,961,18
+153,2025-02-23,Brooke,McQuigge,Major,Major - Check to the Head,1002,192
+161,2025-03-12,Sarah,Fillier,Major,Major - Check to the Head,1077,205
+170,2025-04-01,Kati,Tabin,Major,Major - Check to the Head,1157,84
+171,2025-04-02,Zoe,Boyd,Major,Major - Check to the Head,1169,52
+195,2025-05-07,Britta,Curl-Salemme,Major,Major - Check to the Head,1245,189
+215,2025-11-26,Emma,Greco,Major,Major - Check to the Head,1383,118
+237,2025-12-27,Laura,Kluge,Minor,Check to the Head (Accidental),1514,212
+240,2025-12-28,Aneta,Tejralová,Major,Major - Check to the Head,1537,62
+243,2026-01-02,Emmy,Fecteau,Minor,Check to the Head (Accidental),1560,204
+250,2026-01-07,Megan,Carter,Minor,Check to the Head (Accidental),1593,208
+253,2026-01-11,Abby,Roque,Match,Match-Check to the Head,1614,42
+257,2026-01-17,Hannah,Miller,Minor,Check to the Head (Accidental),1644,89
+308,2026-04-04,Emmy,Fecteau,Major,Major - Check to the Head,1973,204
+312,2026-04-11,Micah,Zandee-Hart,Major,Major - Check to the Head,2011,47
+324,2026-04-22,Alina,Müller,Minor,Check to the Head (Accidental),2087,15
+337,2025-11-17,Hannah,Brandt,Minor,Check to the Head (Accidental),1344,1
+338,2026-04-30,Rylind,MacKinnon,Major,Major - Check to the Head,2122,232
+340,2026-05-02,Britta,Curl-Salemme,Major,Major - Check to the Head,2140,189
+389,2026-12-22,Katelyn,Roberts,Major,Major - Check to the Head,2448,368

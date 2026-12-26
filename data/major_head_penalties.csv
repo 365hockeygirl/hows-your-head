@@ -1,0 +1,16 @@
+game_id,date_played,player_penalized_info.first_name,player_penalized_info.last_name,penalty_class,lang_penalty_description,id,player_id
+116,2024-12-21,Rylind,MacKinnon,Major,Major - Check to the Head,712,232
+121,2024-12-30,Catherine,Dubois,Major,Major - Check to the Head,743,157
+148,2025-02-17,Sophie,Shirley,Major,Major - Check to the Head,961,18
+153,2025-02-23,Brooke,McQuigge,Major,Major - Check to the Head,1002,192
+161,2025-03-12,Sarah,Fillier,Major,Major - Check to the Head,1077,205
+170,2025-04-01,Kati,Tabin,Major,Major - Check to the Head,1157,84
+171,2025-04-02,Zoe,Boyd,Major,Major - Check to the Head,1169,52
+195,2025-05-07,Britta,Curl-Salemme,Major,Major - Check to the Head,1245,189
+215,2025-11-26,Emma,Greco,Major,Major - Check to the Head,1383,118
+240,2025-12-28,Aneta,Tejralová,Major,Major - Check to the Head,1537,62
+308,2026-04-04,Emmy,Fecteau,Major,Major - Check to the Head,1973,204
+312,2026-04-11,Micah,Zandee-Hart,Major,Major - Check to the Head,2011,47
+338,2026-04-30,Rylind,MacKinnon,Major,Major - Check to the Head,2122,232
+340,2026-05-02,Britta,Curl-Salemme,Major,Major - Check to the Head,2140,189
+389,2026-12-22,Katelyn,Roberts,Major,Major - Check to the Head,2448,368
