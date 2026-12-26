@@ -1,2 +1,2 @@
-game_id,game_summary_link,date_played,period,minutes_formatted,player_penalized_info.first_name,player_penalized_info.last_name,penalty_class,lang_penalty_description,id,player_id
-253,https://www.thepwhl.com/en/stats/game-center/253,2026-01-11,3rd,5:00,Abby,Roque,Match,Match-Check to the Head,1614,42
+game_id,game_summary_link,time_off_formatted,date_played,period,minutes_formatted,player_penalized_info.first_name,player_penalized_info.last_name,penalty_class,lang_penalty_description,id,player_id
+253,https://www.thepwhl.com/en/stats/game-center/253,4:06,2026-01-11,3rd,5:00,Abby,Roque,Match,Match-Check to the Head,1614,42

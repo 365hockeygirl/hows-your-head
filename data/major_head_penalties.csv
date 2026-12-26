@@ -1,16 +1,16 @@
-game_id,game_summary_link,date_played,period,minutes_formatted,player_penalized_info.first_name,player_penalized_info.last_name,penalty_class,lang_penalty_description,id,player_id
-116,https://www.thepwhl.com/en/stats/game-center/116,2024-12-21,3rd,5:00,Rylind,MacKinnon,Major,Major - Check to the Head,712,232
-121,https://www.thepwhl.com/en/stats/game-center/121,2024-12-30,2nd,5:00,Catherine,Dubois,Major,Major - Check to the Head,743,157
-148,https://www.thepwhl.com/en/stats/game-center/148,2025-02-17,2nd,5:00,Sophie,Shirley,Major,Major - Check to the Head,961,18
-153,https://www.thepwhl.com/en/stats/game-center/153,2025-02-23,2nd,5:00,Brooke,McQuigge,Major,Major - Check to the Head,1002,192
-161,https://www.thepwhl.com/en/stats/game-center/161,2025-03-12,3rd,5:00,Sarah,Fillier,Major,Major - Check to the Head,1077,205
-170,https://www.thepwhl.com/en/stats/game-center/170,2025-04-01,1st,5:00,Kati,Tabin,Major,Major - Check to the Head,1157,84
-171,https://www.thepwhl.com/en/stats/game-center/171,2025-04-02,3rd,5:00,Zoe,Boyd,Major,Major - Check to the Head,1169,52
-195,https://www.thepwhl.com/en/stats/game-center/195,2025-05-07,2nd,5:00,Britta,Curl-Salemme,Major,Major - Check to the Head,1245,189
-215,https://www.thepwhl.com/en/stats/game-center/215,2025-11-26,1st,5:00,Emma,Greco,Major,Major - Check to the Head,1383,118
-240,https://www.thepwhl.com/en/stats/game-center/240,2025-12-28,1st,5:00,Aneta,Tejralová,Major,Major - Check to the Head,1537,62
-308,https://www.thepwhl.com/en/stats/game-center/308,2026-04-04,1st,5:00,Emmy,Fecteau,Major,Major - Check to the Head,1973,204
-312,https://www.thepwhl.com/en/stats/game-center/312,2026-04-11,3rd,5:00,Micah,Zandee-Hart,Major,Major - Check to the Head,2011,47
-338,https://www.thepwhl.com/en/stats/game-center/338,2026-04-30,1st,5:00,Rylind,MacKinnon,Major,Major - Check to the Head,2122,232
-340,https://www.thepwhl.com/en/stats/game-center/340,2026-05-02,2nd,5:00,Britta,Curl-Salemme,Major,Major - Check to the Head,2140,189
-389,https://www.thepwhl.com/en/stats/game-center/389,2026-12-22,1st,5:00,Katelyn,Roberts,Major,Major - Check to the Head,2448,368
+game_id,game_summary_link,time_off_formatted,date_played,period,minutes_formatted,player_penalized_info.first_name,player_penalized_info.last_name,penalty_class,lang_penalty_description,id,player_id
+116,https://www.thepwhl.com/en/stats/game-center/116,5:18,2024-12-21,3rd,5:00,Rylind,MacKinnon,Major,Major - Check to the Head,712,232
+121,https://www.thepwhl.com/en/stats/game-center/121,20:00,2024-12-30,2nd,5:00,Catherine,Dubois,Major,Major - Check to the Head,743,157
+148,https://www.thepwhl.com/en/stats/game-center/148,0:50,2025-02-17,2nd,5:00,Sophie,Shirley,Major,Major - Check to the Head,961,18
+153,https://www.thepwhl.com/en/stats/game-center/153,7:49,2025-02-23,2nd,5:00,Brooke,McQuigge,Major,Major - Check to the Head,1002,192
+161,https://www.thepwhl.com/en/stats/game-center/161,5:10,2025-03-12,3rd,5:00,Sarah,Fillier,Major,Major - Check to the Head,1077,205
+170,https://www.thepwhl.com/en/stats/game-center/170,14:45,2025-04-01,1st,5:00,Kati,Tabin,Major,Major - Check to the Head,1157,84
+171,https://www.thepwhl.com/en/stats/game-center/171,8:55,2025-04-02,3rd,5:00,Zoe,Boyd,Major,Major - Check to the Head,1169,52
+195,https://www.thepwhl.com/en/stats/game-center/195,14:37,2025-05-07,2nd,5:00,Britta,Curl-Salemme,Major,Major - Check to the Head,1245,189
+215,https://www.thepwhl.com/en/stats/game-center/215,2:11,2025-11-26,1st,5:00,Emma,Greco,Major,Major - Check to the Head,1383,118
+240,https://www.thepwhl.com/en/stats/game-center/240,11:25,2025-12-28,1st,5:00,Aneta,Tejralová,Major,Major - Check to the Head,1537,62
+308,https://www.thepwhl.com/en/stats/game-center/308,17:48,2026-04-04,1st,5:00,Emmy,Fecteau,Major,Major - Check to the Head,1973,204
+312,https://www.thepwhl.com/en/stats/game-center/312,11:15,2026-04-11,3rd,5:00,Micah,Zandee-Hart,Major,Major - Check to the Head,2011,47
+338,https://www.thepwhl.com/en/stats/game-center/338,15:32,2026-04-30,1st,5:00,Rylind,MacKinnon,Major,Major - Check to the Head,2122,232
+340,https://www.thepwhl.com/en/stats/game-center/340,19:12,2026-05-02,2nd,5:00,Britta,Curl-Salemme,Major,Major - Check to the Head,2140,189
+389,https://www.thepwhl.com/en/stats/game-center/389,16:08,2026-12-22,1st,5:00,Katelyn,Roberts,Major,Major - Check to the Head,2448,368
