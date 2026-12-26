@@ -1,9 +1,9 @@
-game_id,date_played,player_penalized_info.first_name,player_penalized_info.last_name,penalty_class,lang_penalty_description,id,player_id
-107,2024-12-01,Emmy,Fecteau,Minor,Check to the Head (Accidental),652,204
-109,2024-12-04,Maggie,Flaherty,Minor,Check to the Head (Accidental),664,79
-237,2025-12-27,Laura,Kluge,Minor,Check to the Head (Accidental),1514,212
-243,2026-01-02,Emmy,Fecteau,Minor,Check to the Head (Accidental),1560,204
-250,2026-01-07,Megan,Carter,Minor,Check to the Head (Accidental),1593,208
-257,2026-01-17,Hannah,Miller,Minor,Check to the Head (Accidental),1644,89
-324,2026-04-22,Alina,Müller,Minor,Check to the Head (Accidental),2087,15
-337,2025-11-17,Hannah,Brandt,Minor,Check to the Head (Accidental),1344,1
+game_id,game_summary_link,date_played,period,minutes_formatted,player_penalized_info.first_name,player_penalized_info.last_name,penalty_class,lang_penalty_description,id,player_id
+107,https://www.thepwhl.com/en/stats/game-center/107,2024-12-01,3rd,2:00,Emmy,Fecteau,Minor,Check to the Head (Accidental),652,204
+109,https://www.thepwhl.com/en/stats/game-center/109,2024-12-04,2nd,2:00,Maggie,Flaherty,Minor,Check to the Head (Accidental),664,79
+237,https://www.thepwhl.com/en/stats/game-center/237,2025-12-27,1st,2:00,Laura,Kluge,Minor,Check to the Head (Accidental),1514,212
+243,https://www.thepwhl.com/en/stats/game-center/243,2026-01-02,2nd,2:00,Emmy,Fecteau,Minor,Check to the Head (Accidental),1560,204
+250,https://www.thepwhl.com/en/stats/game-center/250,2026-01-07,3rd,2:00,Megan,Carter,Minor,Check to the Head (Accidental),1593,208
+257,https://www.thepwhl.com/en/stats/game-center/257,2026-01-17,2nd,2:00,Hannah,Miller,Minor,Check to the Head (Accidental),1644,89
+324,https://www.thepwhl.com/en/stats/game-center/324,2026-04-22,3rd,2:00,Alina,Müller,Minor,Check to the Head (Accidental),2087,15
+337,https://www.thepwhl.com/en/stats/game-center/337,2025-11-17,2nd,2:00,Hannah,Brandt,Minor,Check to the Head (Accidental),1344,1
