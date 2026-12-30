@@ -62,7 +62,7 @@ def get_pbp_df_for_game_id(game_id):
     return penalties_df
 
 S3_FIRST_GAME_ID = 0
-S3_LAST_GAME_ID = 400
+S3_LAST_GAME_ID = 700
 
 dfs = []
 
@@ -84,7 +84,17 @@ penalties_df.head()
 
 penalties_df.columns.tolist()
 
-head_penalties_simple = penalties_df[['game_id', 'date_played','player_penalized_info.first_name', 'player_penalized_info.last_name', 'penalty_class', 'lang_penalty_description', 'id', 'player_id',]]
+head_penalties_simple = penalties_df[['game_id', 'date_played', 'period', 'time_off_formatted', 'player_penalized_info.first_name', 'player_penalized_info.last_name', 'penalty_class', 'lang_penalty_description', 'id', 'player_id',]]
+
+# Add the 'game_summary_link' column
+link_column = 'https://www.thepwhl.com/en/stats/game-center/' + head_penalties_simple['game_id'].astype(str)
+
+# Find the index of 'game_id' and insert the new column right after it
+game_id_index = head_penalties_simple.columns.get_loc('game_id')
+head_penalties_simple.insert(game_id_index + 1, 'game_summary_link', link_column)
+
+# Display the updated DataFrame structure
+head_penalties_simple.head()
 
 head_penalties_simple
 
